@@ -4,6 +4,13 @@ This fork is based on OpenUltron by codeWithNitish01, licensed under Apache 2.0.
 The original LICENSE and NOTICE files are kept unchanged. Changes made in this
 fork are documented here, as the license requires.
 
+## 2026-12-28 · Independently maintained JARVIS Desktop
+
+- Set the review owner to @alkingking5034-coder on the JARVIS main branch.
+- Separated the current Windows setup and contribution instructions from the earlier clients’ guides.
+- Updated repository issue templates, removed the inherited sponsorship link and routed reports to this project's maintainer.
+- Kept the upstream history, LICENSE, NOTICE, installed profiles and application code intact.
+
 ## 2026-12-28 · JARVIS Arabic playback
 
 - Bundled offline Arabic speech with the portable package. Audio is generated in an isolated worker.

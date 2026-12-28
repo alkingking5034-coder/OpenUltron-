@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for reporting a bug! Please fill out the information below to help us investigate.
+        Describe the JARVIS issue without posting access tokens, keys, or personal account information.
   - type: textarea
     id: description
     attributes:
@@ -19,7 +19,7 @@ body:
       label: Steps to Reproduce
       description: Steps to reproduce the behavior.
       placeholder: |
-        1. Run `ultron ask "..."`
+        1. Open JARVIS.exe
         2. See error...
     validations:
       required: true

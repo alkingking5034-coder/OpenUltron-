@@ -1,16 +1,16 @@
 # Security policy
 
-Ultron can hear you, see your screen and act on your PC and phone, so security reports are very welcome.
+JARVIS Desktop runs on Windows and can access the accounts and devices you connect.
 
 ## Reporting a vulnerability
 
 **Please do not open a public issue, pull request or discussion for a security problem.**
 
-Report it privately: go to the [Security tab](https://github.com/codeWithNitish01/OpenUltron/security) and choose **Report a vulnerability**. Only the maintainers can see the report.
+Use **Report a vulnerability** in this repository’s Security tab when enabled. Otherwise, contact the [JARVIS maintainer](https://github.com/alkingking5034-coder) privately to arrange a confidential channel before sharing any details.
 
 Please include:
 
-- what an attacker can do, and what they need first (on the same machine, on the same network, a web page you visit, text Ultron reads);
+- what an attacker can do, and what they need first (on the same machine, on the same network, a web page you visit, text JARVIS reads);
 - the steps to reproduce it, or a small proof of concept;
 - the version or commit, your operating system, and whether it is the PC or the Android app;
 - a suggested fix, if you have one.
